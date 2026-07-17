@@ -1,0 +1,103 @@
+RANGOS DE LÍNEAS DEL CÓDIGO
+Archivo: frontend/src/App.jsx
+
+[títulos]
+- Línea inicial: 136 | Línea final: 136
+- Línea inicial: 160 | Línea final: 160
+- Línea inicial: 164 | Línea final: 164
+- Línea inicial: 168 | Línea final: 168
+- Línea inicial: 180 | Línea final: 180
+- Línea inicial: 185 | Línea final: 185
+- Línea inicial: 195 | Línea final: 195
+- Línea inicial: 204 | Línea final: 204
+- Línea inicial: 216 | Línea final: 216
+- Línea inicial: 232 | Línea final: 232
+- Línea inicial: 250 | Línea final: 250
+- Línea inicial: 264 | Línea final: 264
+- Línea inicial: 282 | Línea final: 282
+- Línea inicial: 301 | Línea final: 301
+- Línea inicial: 311 | Línea final: 311
+- Línea inicial: 331 | Línea final: 331
+- Línea inicial: 375 | Línea final: 375
+- Línea inicial: 379 | Línea final: 379
+- Línea inicial: 387 | Línea final: 387
+- Línea inicial: 395 | Línea final: 395
+- Línea inicial: 413 | Línea final: 413
+- Línea inicial: 415 | Línea final: 415
+- Línea inicial: 422 | Línea final: 422
+- Línea inicial: 433 | Línea final: 433
+
+[listas ordenadas]
+- Línea inicial: 302 | Línea final: 308
+- Línea inicial: 435 | Línea final: 439
+
+[listas desordenadas]
+- Línea inicial: 312 | Línea final: 320
+- Línea inicial: 380 | Línea final: 384
+- Línea inicial: 388 | Línea final: 392
+- Línea inicial: 396 | Línea final: 400
+- Línea inicial: 416 | Línea final: 421
+
+[secciones]
+- Línea inicial: 130 | Línea final: 151
+- Línea inicial: 153 | Línea final: 174
+- Línea inicial: 176 | Línea final: 189
+- Línea inicial: 191 | Línea final: 210
+- Línea inicial: 212 | Línea final: 226
+- Línea inicial: 228 | Línea final: 245
+- Línea inicial: 247 | Línea final: 259
+- Línea inicial: 261 | Línea final: 276
+- Línea inicial: 278 | Línea final: 324
+- Línea inicial: 326 | Línea final: 368
+
+[imágenes]
+- Línea inicial: 149 | Línea final: 149
+- Línea inicial: 156 | Línea final: 156
+- Línea inicial: 202 | Línea final: 202
+- Línea inicial: 255 | Línea final: 255
+- Línea inicial: 269 | Línea final: 269
+
+[iframes]
+- Línea inicial: 236 | Línea final: 242
+- Línea inicial: 339 | Línea final: 345
+
+[tablas]
+- Línea inicial: 284 | Línea final: 297
+
+[formularios]
+- Línea inicial: 354 | Línea final: 366
+
+[hipervínculos]
+- Línea inicial: 114 | Línea final: 114
+- Línea inicial: 119 | Línea final: 119
+- Línea inicial: 120 | Línea final: 120
+- Línea inicial: 121 | Línea final: 121
+- Línea inicial: 122 | Línea final: 122
+- Línea inicial: 123 | Línea final: 123
+- Línea inicial: 125 | Línea final: 125
+- Línea inicial: 139 | Línea final: 139
+- Línea inicial: 140 | Línea final: 140
+- Línea inicial: 348 | Línea final: 348
+- Línea inicial: 349 | Línea final: 349
+- Línea inicial: 350 | Línea final: 350
+- Línea inicial: 351 | Línea final: 351
+- Línea inicial: 399 | Línea final: 399
+
+[anclas]
+- Línea inicial: 114 | Línea final: 114
+- Línea inicial: 119 | Línea final: 119
+- Línea inicial: 120 | Línea final: 120
+- Línea inicial: 121 | Línea final: 121
+- Línea inicial: 122 | Línea final: 122
+- Línea inicial: 123 | Línea final: 123
+- Línea inicial: 125 | Línea final: 125
+- Línea inicial: 139 | Línea final: 139
+- Línea inicial: 140 | Línea final: 140
+
+[videos]
+- Línea inicial: 231 | Línea final: 231
+- Línea inicial: 238 | Línea final: 238
+- Línea inicial: 239 | Línea final: 239
+
+[mapa interactivo]
+- Línea inicial: 341 | Línea final: 341
