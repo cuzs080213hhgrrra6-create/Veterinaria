@@ -1,0 +1,83 @@
+UBICACIÓN DE COMPONENTES EN EL CÓDIGO
+===================================
+
+Archivo principal: frontend/src/App.jsx
+
+1. TÍTULOS
+- Se encuentran dentro del componente HomePage, principalmente en las secciones de inicio, nosotros, servicios, promociones, horarios y contacto.
+- Ejemplos de ubicación:
+  - Inicio: líneas alrededor de 130 a 150
+  - Nosotros: líneas alrededor de 153 a 173
+  - Servicios: líneas alrededor de 191 a 210
+  - Contacto: líneas alrededor de 326 a 335
+
+2. LISTAS ORDENADAS
+- Se usan en la sección de proceso de atención, dentro del bloque de horarios y atención.
+- Ubicación aproximada: líneas 300 a 308
+
+3. LISTAS DESORDENADAS
+- Se usan para mostrar especialidades de la clínica y también en el footer y la página de privacidad.
+- Ubicación aproximada:
+  - Especialidades: líneas 311 a 319
+  - Footer: líneas 379 a 399
+  - Privacidad: líneas 415 a 421
+
+4. SECCIONES
+- Todas las áreas grandes de contenido están definidas con la etiqueta <section>.
+- Se encuentran distribuidas a lo largo del componente HomePage, desde el inicio hasta el formulario de contacto.
+- Ubicación aproximada:
+  - Inicio: líneas 129 a 151
+  - Nosotros: líneas 153 a 174
+  - Servicios: líneas 191 a 210
+  - Promociones: líneas 212 a 226
+  - Video institucional: líneas 228 a 245
+  - Galería: líneas 247 a 258
+  - Testimonios: líneas 260 a 274
+  - Horarios: líneas 276 a 323
+  - Contacto: líneas 326 a 373
+
+5. IMÁGENES
+- Se usan tanto en el hero como en las tarjetas de servicios, galería y testimonios.
+- Ubicación aproximada:
+  - Hero principal: líneas 147 a 150
+  - Imagen de nosotros: líneas 154 a 158
+  - Imágenes de servicios: líneas 201 a 207
+  - Galería de pacientes: líneas 252 a 257
+  - Avatar de testimonios: líneas 267 a 271
+
+6. IFRAMES
+- Se utilizan para incrustar el video institucional y el mapa interactivo.
+- Ubicación aproximada:
+  - Video: líneas 235 a 243
+  - Mapa: líneas 338 a 346
+
+7. TABLAS
+- Se usa una tabla para mostrar los horarios de atención.
+- Ubicación aproximada: líneas 283 a 299
+
+8. FORMULARIOS
+- El formulario de contacto se encuentra en la sección de contacto.
+- Ubicación aproximada: líneas 354 a 373
+
+9. HIPERVÍNCULOS
+- Se usan en la navegación del encabezado, botones de acción, enlaces sociales y enlaces del footer.
+- Ubicación aproximada:
+  - Navegación: líneas 114 a 125
+  - Botones principales: líneas 137 a 141
+  - Sociales: líneas 347 a 352
+  - Footer: líneas 395 a 400
+
+10. ANCLAS
+- Son enlaces internos que llevan a secciones de la misma página.
+- Se usan en la barra de navegación y en botones como "Conoce nuestros servicios" y "Contáctanos".
+- Ubicación aproximada:
+  - Navegación: líneas 119 a 123
+  - Botones: líneas 139 a 140
+
+11. VIDEOS
+- El video institucional está incrustado usando un iframe de YouTube.
+- Ubicación aproximada: líneas 228 a 245
+
+12. MAPA INTERACTIVO
+- El mapa se muestra con un iframe de Google Maps en la sección de contacto.
+- Ubicación aproximada: líneas 337 a 346
