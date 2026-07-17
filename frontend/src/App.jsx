@@ -83,7 +83,7 @@ function HomePage() {
     setFeedback({ type: '', message: '' })
 
     try {
-      const response = await fetch('/api/contact', {
+      const response = await fetch('/.netlify/functions/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
@@ -100,7 +100,7 @@ function HomePage() {
     } catch (error) {
       const message = error instanceof Error && error.message && error.message !== 'Failed to fetch'
         ? error.message
-        : 'No se pudo conectar con el servidor. Asegúrate de que el backend esté ejecutándose.'
+        : 'No se pudo conectar con la función de contacto. Verifica la configuración en Netlify.'
       setFeedback({ type: 'error', message })
     } finally {
       setIsSubmitting(false)

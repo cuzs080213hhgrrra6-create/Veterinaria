@@ -1,0 +1,20 @@
+COMANDOS PARA DESPLEGAR EN NETLIFY
+=================================
+
+1) Instalar dependencias:
+npm install
+npm --prefix frontend install
+
+2) Compilar el frontend:
+npm --prefix frontend run build
+
+3) Ejecutar localmente con Netlify Dev (opcional):
+npx netlify dev
+
+4) Variables de entorno requeridas en Netlify:
+EMAIL_USER=tu-correo@gmail.com
+EMAIL_PASS=tu-contraseña-de-aplicación
+EMAIL_TO=correo-destino@gmail.com
+
+5) El formulario enviará los mensajes a través de la función:
+/.netlify/functions/contact
