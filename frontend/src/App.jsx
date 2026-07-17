@@ -146,7 +146,7 @@ function HomePage() {
           </motion.div>
 
           <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.7 }} className="rounded-[2rem] border border-emerald-100 bg-white/80 p-3 shadow-[0_20px_80px_rgba(16,185,129,0.15)] backdrop-blur">
-            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1200&q=80" alt="Veterinaria atendiendo a una mascota" className="h-[460px] w-full rounded-[1.5rem] object-cover" />
+            <img src="https://i.pinimg.com/originals/a2/87/78/a287784213224c38cde9973a5eb7336c.jpg?nii=t" alt="Veterinaria atendiendo a una mascota" className="h-[460px] w-full rounded-[1.5rem] object-cover" />
           </motion.div>
         </section>
 
