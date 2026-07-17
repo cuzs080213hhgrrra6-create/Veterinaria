@@ -108,8 +108,8 @@ function HomePage() {
   }
 
   return (
-    <div className="min-h-screen bg-[linear-gradient(135deg,#f8f7f2_0%,#eef8f4_100%)] text-slate-800">
-      <header className="sticky top-0 z-50 border-b border-white/70 bg-white/80 backdrop-blur-xl">
+    <div className="min-h-screen bg-[linear-gradient(135deg,#fdf9f1_0%,#f4fbf7_45%,#eef7f4_100%)] text-slate-800">
+      <header className="sticky top-0 z-50 border-b border-emerald-100 bg-white/80 backdrop-blur-xl">
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8" aria-label="Navegación principal">
           <a href="#inicio" className="flex items-center gap-2 text-lg font-semibold text-slate-900">
             <PawPrint className="h-5 w-5 text-emerald-600" />
@@ -134,7 +134,7 @@ function HomePage() {
               Atención veterinaria moderna y amorosa
             </div>
             <h1 className="text-4xl font-semibold leading-tight text-slate-900 sm:text-5xl lg:text-6xl">Veterinaria Patitas Felices <span className="mt-2 block text-3xl text-emerald-700 sm:text-4xl lg:text-5xl">Cuidamos a tus mascotas con profesionalismo, calidez y tecnología.</span></h1>
-            <p className="max-w-2xl text-lg text-slate-600">En Veterinaria Patitas Felices ofrecemos consultorías, prevención, cirugía y hospitalización para que cada visita sea una experiencia segura y tranquila.</p>
+            <p className="max-w-2xl text-lg text-slate-600">En nuestra clínica ofrecemos consultas, vacunas, esterilización, hospitalización y seguimiento personalizado para que cada visita sea segura y tranquila.</p>
             <div className="flex flex-wrap gap-3">
               <a href="#servicios" className="rounded-full bg-emerald-600 px-6 py-3 font-semibold text-white shadow-lg transition hover:bg-emerald-700">Conoce nuestros servicios</a>
               <a href="#contacto" className="rounded-full border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-700 transition hover:border-emerald-500 hover:text-emerald-700">Contáctanos</a>
@@ -145,13 +145,13 @@ function HomePage() {
             </div>
           </motion.div>
 
-          <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.7 }} className="rounded-[2rem] border border-white/70 bg-white/70 p-3 shadow-[0_20px_80px_rgba(15,23,42,0.12)] backdrop-blur">
+          <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.7 }} className="rounded-[2rem] border border-emerald-100 bg-white/80 p-3 shadow-[0_20px_80px_rgba(16,185,129,0.15)] backdrop-blur">
             <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1200&q=80" alt="Veterinaria atendiendo a una mascota" className="h-[460px] w-full rounded-[1.5rem] object-cover" />
           </motion.div>
         </section>
 
         <section id="nosotros" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-          <div className="grid gap-10 rounded-[2rem] border border-white/70 bg-white/80 p-8 shadow-sm lg:grid-cols-[0.9fr_1.1fr] lg:p-12">
+          <div className="grid gap-10 rounded-[2rem] border border-emerald-100 bg-white/90 p-8 shadow-[0_12px_40px_rgba(16,185,129,0.08)] lg:grid-cols-[0.9fr_1.1fr] lg:p-12">
             <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }}>
               <img src="https://images.unsplash.com/photo-1583512603805-3cc6b41f3edb?auto=format&fit=crop&w=1000&q=80" alt="Equipo veterinario con mascotas" className="h-full min-h-[280px] w-full rounded-[1.5rem] object-cover" />
             </motion.div>
@@ -198,7 +198,7 @@ function HomePage() {
           </div>
           <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
             {services.map((service, index) => (
-              <motion.article key={service.title} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.4, delay: index * 0.05 }} className="overflow-hidden rounded-[1.75rem] border border-white/70 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+              <motion.article key={service.title} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.4, delay: index * 0.05 }} className="overflow-hidden rounded-[1.75rem] border border-emerald-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
                 <img src={service.image} alt={service.title} className="h-48 w-full object-cover" />
                 <div className="p-6">
                   <h3 className="text-xl font-semibold text-slate-900">{service.title}</h3>
@@ -210,7 +210,7 @@ function HomePage() {
         </section>
 
         <section id="promociones" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-          <div className="rounded-[2rem] border border-white/70 bg-slate-900 p-8 text-white shadow-2xl lg:p-12">
+          <div className="rounded-[2rem] border border-emerald-500/20 bg-[linear-gradient(135deg,#0f172a_0%,#134e4a_100%)] p-8 text-white shadow-2xl lg:p-12">
             <div className="mb-8 max-w-2xl">
               <p className="text-sm font-semibold uppercase tracking-[0.4em] text-emerald-300">Promociones</p>
               <h2 className="mt-2 text-3xl font-semibold">Ofertas vigentes para cuidar mejor a tu compañero</h2>
@@ -221,6 +221,25 @@ function HomePage() {
                   <p className="font-medium">{promo}</p>
                 </div>
               ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+          <div className="grid gap-8 rounded-[2rem] border border-emerald-100 bg-white/90 p-8 shadow-[0_12px_40px_rgba(16,185,129,0.08)] lg:grid-cols-[0.95fr_1.05fr] lg:p-12">
+            <div className="flex flex-col justify-center">
+              <p className="text-sm font-semibold uppercase tracking-[0.4em] text-emerald-700">Video institucional</p>
+              <h2 className="mt-2 text-3xl font-semibold text-slate-900">Descubre la esencia de nuestra clínica</h2>
+              <p className="mt-4 text-lg text-slate-600">Mira este video dentro de la página para conocer más sobre el cuidado, la tecnología y la calidez con la que atendemos a cada mascota.</p>
+            </div>
+            <div className="overflow-hidden rounded-[1.5rem] border border-emerald-100 bg-slate-950 shadow-2xl">
+              <iframe
+                className="aspect-video w-full"
+                src="https://www.youtube.com/embed/RLh_sELXQGU?si=FEWXo8uWqkjH8i_j"
+                title="Video institucional de la veterinaria"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              ></iframe>
             </div>
           </div>
         </section>
@@ -246,7 +265,7 @@ function HomePage() {
           </div>
           <div className="grid gap-6 lg:grid-cols-3">
             {testimonials.map((item) => (
-              <motion.article key={item.name} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="rounded-[1.75rem] border border-white/70 bg-white p-6 shadow-sm">
+              <motion.article key={item.name} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="rounded-[1.75rem] border border-emerald-100 bg-white p-6 shadow-sm">
                 <img src={item.image} alt={item.name} className="h-16 w-16 rounded-full object-cover" />
                 <div className="mt-4 text-amber-500">{'★'.repeat(item.rating)}</div>
                 <p className="mt-4 text-slate-600">“{item.comment}”</p>
@@ -257,7 +276,7 @@ function HomePage() {
         </section>
 
         <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-          <div className="grid gap-10 rounded-[2rem] border border-white/70 bg-white/80 p-8 shadow-sm lg:grid-cols-[1fr_0.95fr] lg:p-12">
+          <div className="grid gap-10 rounded-[2rem] border border-emerald-100 bg-white/90 p-8 shadow-sm lg:grid-cols-[1fr_0.95fr] lg:p-12">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.4em] text-emerald-700">Horarios</p>
               <h2 className="mt-2 text-3xl font-semibold text-slate-900">Nuestro horario de atención</h2>
@@ -348,18 +367,6 @@ function HomePage() {
           </div>
         </section>
 
-        <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-          <div className="rounded-[2rem] border border-white/70 bg-white/80 p-8 shadow-sm lg:p-12">
-            <div className="grid gap-10 lg:grid-cols-[1fr_0.95fr]">
-              <div>
-                <p className="text-sm font-semibold uppercase tracking-[0.4em] text-emerald-700">Video</p>
-                <h2 className="mt-2 text-3xl font-semibold text-slate-900">Un vistazo a nuestro cuidado veterinario</h2>
-                <p className="mt-4 text-slate-600">Nuestro compromiso con la salud animal se refleja en cada detalle del servicio que ofrecemos.</p>
-              </div>
-              <iframe className="aspect-video w-full rounded-[1.5rem]" src="https://www.youtube.com/embed/3M7h3sMpgbA" title="Video promocional veterinario" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
-            </div>
-          </div>
-        </section>
       </main>
 
       <footer className="border-t border-white/70 bg-slate-900/95 text-slate-300">
