@@ -1,103 +1,30 @@
-RANGOS DE LÍNEAS DEL CÓDIGO
-Archivo: frontend/src/App.jsx
+RANGOS DE LINEAS DEL CODIGO
+Archivo base: frontend/src/App.jsx
 
-[títulos]
-- Línea inicial: 136 | Línea final: 136
-- Línea inicial: 160 | Línea final: 160
-- Línea inicial: 164 | Línea final: 164
-- Línea inicial: 168 | Línea final: 168
-- Línea inicial: 180 | Línea final: 180
-- Línea inicial: 185 | Línea final: 185
-- Línea inicial: 195 | Línea final: 195
-- Línea inicial: 204 | Línea final: 204
-- Línea inicial: 216 | Línea final: 216
-- Línea inicial: 232 | Línea final: 232
-- Línea inicial: 250 | Línea final: 250
-- Línea inicial: 264 | Línea final: 264
-- Línea inicial: 282 | Línea final: 282
-- Línea inicial: 301 | Línea final: 301
-- Línea inicial: 311 | Línea final: 311
-- Línea inicial: 331 | Línea final: 331
-- Línea inicial: 375 | Línea final: 375
-- Línea inicial: 379 | Línea final: 379
-- Línea inicial: 387 | Línea final: 387
-- Línea inicial: 395 | Línea final: 395
-- Línea inicial: 413 | Línea final: 413
-- Línea inicial: 415 | Línea final: 415
-- Línea inicial: 422 | Línea final: 422
-- Línea inicial: 433 | Línea final: 433
+TABLA 1 - ELEMENTOS HTML SOLICITADOS
+| Elemento | Ubicacion (lineas) | Estado |
+|---|---|---|
+| Titulos | 136, 160, 164, 168, 180, 185, 195, 204, 216, 232, 250, 264, 282, 301, 311, 331, 375, 379, 387, 395, 413, 415, 422, 433 | Encontrado |
+| Listas ordenadas | 302-308, 435-439 | Encontrado |
+| Listas desordenadas | 312-320, 380-384, 388-392, 396-400, 416-421 | Encontrado |
+| Secciones | 130-151, 153-174, 176-189, 191-210, 212-226, 228-245, 247-259, 261-276, 278-324, 326-368 | Encontrado |
+| Imagenes | 149, 156, 202, 255, 269 | Encontrado |
+| Iframes | 236-242, 339-345 | Encontrado |
+| Hipervinculos | 114, 119, 120, 121, 122, 123, 125, 139, 140, 348, 349, 350, 351, 399 | Encontrado |
+| Anclas (enlaces internos) | 114, 119, 120, 121, 122, 123, 125, 139, 140 | Encontrado |
+| Tablas | 284-297 | Encontrado |
+| Formularios | 354-366 | Encontrado |
 
-[listas ordenadas]
-- Línea inicial: 302 | Línea final: 308
-- Línea inicial: 435 | Línea final: 439
-
-[listas desordenadas]
-- Línea inicial: 312 | Línea final: 320
-- Línea inicial: 380 | Línea final: 384
-- Línea inicial: 388 | Línea final: 392
-- Línea inicial: 396 | Línea final: 400
-- Línea inicial: 416 | Línea final: 421
-
-[secciones]
-- Línea inicial: 130 | Línea final: 151
-- Línea inicial: 153 | Línea final: 174
-- Línea inicial: 176 | Línea final: 189
-- Línea inicial: 191 | Línea final: 210
-- Línea inicial: 212 | Línea final: 226
-- Línea inicial: 228 | Línea final: 245
-- Línea inicial: 247 | Línea final: 259
-- Línea inicial: 261 | Línea final: 276
-- Línea inicial: 278 | Línea final: 324
-- Línea inicial: 326 | Línea final: 368
-
-[imágenes]
-- Línea inicial: 149 | Línea final: 149
-- Línea inicial: 156 | Línea final: 156
-- Línea inicial: 202 | Línea final: 202
-- Línea inicial: 255 | Línea final: 255
-- Línea inicial: 269 | Línea final: 269
-
-[iframes]
-- Línea inicial: 236 | Línea final: 242
-- Línea inicial: 339 | Línea final: 345
-
-[tablas]
-- Línea inicial: 284 | Línea final: 297
-
-[formularios]
-- Línea inicial: 354 | Línea final: 366
-
-[hipervínculos]
-- Línea inicial: 114 | Línea final: 114
-- Línea inicial: 119 | Línea final: 119
-- Línea inicial: 120 | Línea final: 120
-- Línea inicial: 121 | Línea final: 121
-- Línea inicial: 122 | Línea final: 122
-- Línea inicial: 123 | Línea final: 123
-- Línea inicial: 125 | Línea final: 125
-- Línea inicial: 139 | Línea final: 139
-- Línea inicial: 140 | Línea final: 140
-- Línea inicial: 348 | Línea final: 348
-- Línea inicial: 349 | Línea final: 349
-- Línea inicial: 350 | Línea final: 350
-- Línea inicial: 351 | Línea final: 351
-- Línea inicial: 399 | Línea final: 399
-
-[anclas]
-- Línea inicial: 114 | Línea final: 114
-- Línea inicial: 119 | Línea final: 119
-- Línea inicial: 120 | Línea final: 120
-- Línea inicial: 121 | Línea final: 121
-- Línea inicial: 122 | Línea final: 122
-- Línea inicial: 123 | Línea final: 123
-- Línea inicial: 125 | Línea final: 125
-- Línea inicial: 139 | Línea final: 139
-- Línea inicial: 140 | Línea final: 140
-
-[videos]
-- Línea inicial: 231 | Línea final: 231
-- Línea inicial: 238 | Línea final: 238
-- Línea inicial: 239 | Línea final: 239
-
-[mapa interactivo]
-- Línea inicial: 341 | Línea final: 341
+TABLA 2 - SECCIONES DE CONTENIDO SOLICITADAS
+| Seccion solicitada | Evidencia en App.jsx | Estado |
+|---|---|---|
+| Inicio | id en linea 129 y enlace en linea 119 | Encontrado |
+| Sobre nosotros | seccion id en linea 153 y texto en linea 159 | Encontrado |
+| Mision y vision | lineas 164, 168, 180, 185 | Encontrado |
+| Servicios/Productos | id en linea 191 y titulo en linea 194 | Encontrado |
+| Clientes/Aliados estrategicos | clientes en linea 264; aliados estrategicos no explicito | Parcial |
+| Galeria/Portafolio | galeria en linea 250; portafolio no explicito | Parcial |
+| Testimonios/Casos de exito | testimonios en lineas 263-264; casos de exito no explicito | Parcial |
+| Formulario de contacto | seccion en linea 326 y formulario en linea 354 | Encontrado |
+| Redes sociales / Enlaces externos | lineas 348, 349, 350, 351, 399 | Encontrado |
+| Aviso de privacidad/Terminos legales | lineas 397, 398, 413, 433 | Encontrado |

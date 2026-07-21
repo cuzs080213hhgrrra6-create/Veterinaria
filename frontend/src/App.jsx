@@ -50,6 +50,29 @@ const testimonials = [
   { name: 'Mariana P.', comment: 'Siempre confío en Patitas Felices para el cuidado de mi perro.', rating: 5, image: 'https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=300&q=80' },
 ]
 
+const strategicPartners = [
+  {
+    name: 'PetFood Natural Co.',
+    type: 'Aliado nutricional',
+    description: 'Suplementos y alimentos premium para planes de nutrición clínica.',
+  },
+  {
+    name: 'Laboratorio VetCare',
+    type: 'Aliado diagnóstico',
+    description: 'Pruebas de laboratorio con resultados rápidos y confiables.',
+  },
+  {
+    name: 'Fundación Huellas Vivas',
+    type: 'Cliente institucional',
+    description: 'Atención preventiva y campañas de salud para mascotas rescatadas.',
+  },
+  {
+    name: 'Red Grooming Expert',
+    type: 'Aliado de estética',
+    description: 'Protocolos de higiene y cuidado estético con enfoque veterinario.',
+  },
+]
+
 function HomePage() {
   const initialForm = {
     nombre: '',
@@ -119,6 +142,7 @@ function HomePage() {
             <a href="#inicio" className="transition hover:text-emerald-600">Inicio</a>
             <a href="#nosotros" className="transition hover:text-emerald-600">Nosotros</a>
             <a href="#servicios" className="transition hover:text-emerald-600">Servicios</a>
+            <a href="#aliados" className="transition hover:text-emerald-600">Aliados</a>
             <a href="#promociones" className="transition hover:text-emerald-600">Promociones</a>
             <a href="#contacto" className="transition hover:text-emerald-600">Contacto</a>
           </div>
@@ -270,6 +294,32 @@ function HomePage() {
                 <div className="mt-4 text-amber-500">{'★'.repeat(item.rating)}</div>
                 <p className="mt-4 text-slate-600">“{item.comment}”</p>
                 <p className="mt-4 font-semibold text-slate-900">{item.name}</p>
+              </motion.article>
+            ))}
+          </div>
+        </section>
+
+        <section id="aliados" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+          <div className="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-[0.4em] text-emerald-700">Clientes y aliados</p>
+              <h2 className="text-3xl font-semibold text-slate-900">Red de clientes y aliados estratégicos</h2>
+            </div>
+            <p className="max-w-2xl text-slate-600">Trabajamos en conjunto con organizaciones, laboratorios y marcas especializadas para elevar la calidad de cada tratamiento.</p>
+          </div>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {strategicPartners.map((partner, index) => (
+              <motion.article
+                key={partner.name}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: index * 0.06 }}
+                className="rounded-[1.5rem] border border-emerald-100 bg-white p-6 shadow-sm"
+              >
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-700">{partner.type}</p>
+                <h3 className="mt-3 text-lg font-semibold text-slate-900">{partner.name}</h3>
+                <p className="mt-3 text-sm leading-6 text-slate-600">{partner.description}</p>
               </motion.article>
             ))}
           </div>
