@@ -6,6 +6,8 @@ import {
   ShieldCheck,
   HeartHandshake,
   PawPrint,
+  Menu,
+  X,
   Phone,
   MapPin,
   Clock3,
@@ -85,6 +87,7 @@ function HomePage() {
   const [formData, setFormData] = useState(initialForm)
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [feedback, setFeedback] = useState({ type: '', message: '' })
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   const handleChange = (event) => {
     const { name, value } = event.target
@@ -146,8 +149,33 @@ function HomePage() {
             <a href="#promociones" className="transition hover:text-emerald-600">Promociones</a>
             <a href="#contacto" className="transition hover:text-emerald-600">Contacto</a>
           </div>
-          <a href="#contacto" className="rounded-full bg-emerald-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-700">Agenda ya</a>
+          <div className="flex items-center gap-3">
+            <a href="#contacto" className="hidden rounded-full bg-emerald-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-700 md:inline-flex">Agenda ya</a>
+            <button
+              type="button"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-emerald-200 bg-white text-slate-700 transition hover:border-emerald-400 hover:text-emerald-700 md:hidden"
+              aria-label={isMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
+              aria-expanded={isMenuOpen}
+              aria-controls="mobile-menu"
+              onClick={() => setIsMenuOpen((open) => !open)}
+            >
+              {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            </button>
+          </div>
         </nav>
+        {isMenuOpen ? (
+          <div id="mobile-menu" className="border-t border-emerald-100 bg-white px-4 py-4 md:hidden">
+            <div className="flex flex-col gap-3 text-sm font-medium text-slate-700">
+              <a href="#inicio" className="transition hover:text-emerald-600" onClick={() => setIsMenuOpen(false)}>Inicio</a>
+              <a href="#nosotros" className="transition hover:text-emerald-600" onClick={() => setIsMenuOpen(false)}>Nosotros</a>
+              <a href="#servicios" className="transition hover:text-emerald-600" onClick={() => setIsMenuOpen(false)}>Servicios</a>
+              <a href="#aliados" className="transition hover:text-emerald-600" onClick={() => setIsMenuOpen(false)}>Aliados</a>
+              <a href="#promociones" className="transition hover:text-emerald-600" onClick={() => setIsMenuOpen(false)}>Promociones</a>
+              <a href="#contacto" className="transition hover:text-emerald-600" onClick={() => setIsMenuOpen(false)}>Contacto</a>
+              <a href="#contacto" className="mt-1 inline-flex w-full items-center justify-center rounded-full bg-emerald-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-700" onClick={() => setIsMenuOpen(false)}>Agenda ya</a>
+            </div>
+          </div>
+        ) : null}
       </header>
 
       <main id="inicio">
