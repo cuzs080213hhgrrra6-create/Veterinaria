@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import { Routes, Route, Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import {
@@ -88,6 +88,33 @@ function HomePage() {
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [feedback, setFeedback] = useState({ type: '', message: '' })
   const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const [isQuickMenuOpen, setIsQuickMenuOpen] = useState(false)
+  const quickMenuRef = useRef(null)
+
+  useEffect(() => {
+    const handlePointerDown = (event) => {
+      if (quickMenuRef.current && !quickMenuRef.current.contains(event.target)) {
+        setIsQuickMenuOpen(false)
+      }
+    }
+
+    const handleEscape = (event) => {
+      if (event.key === 'Escape') {
+        setIsQuickMenuOpen(false)
+        setIsMenuOpen(false)
+      }
+    }
+
+    document.addEventListener('mousedown', handlePointerDown)
+    document.addEventListener('touchstart', handlePointerDown)
+    document.addEventListener('keydown', handleEscape)
+
+    return () => {
+      document.removeEventListener('mousedown', handlePointerDown)
+      document.removeEventListener('touchstart', handlePointerDown)
+      document.removeEventListener('keydown', handleEscape)
+    }
+  }, [])
 
   const handleChange = (event) => {
     const { name, value } = event.target
@@ -150,6 +177,34 @@ function HomePage() {
             <a href="#contacto" className="transition hover:text-emerald-600">Contacto</a>
           </div>
           <div className="flex items-center gap-3">
+            <div className="relative" ref={quickMenuRef}>
+              <button
+                type="button"
+                className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-emerald-400 hover:text-emerald-700"
+                aria-haspopup="true"
+                aria-expanded={isQuickMenuOpen}
+                aria-controls="quick-menu"
+                onClick={() => {
+                  setIsQuickMenuOpen((open) => !open)
+                  setIsMenuOpen(false)
+                }}
+              >
+                <Menu className="h-4 w-4" />
+                Menú
+              </button>
+              {isQuickMenuOpen ? (
+                <div id="quick-menu" className="absolute right-0 z-50 mt-2 w-52 overflow-hidden rounded-2xl border border-emerald-100 bg-white p-2 shadow-xl">
+                  <div className="flex flex-col text-sm font-medium text-slate-700">
+                    <a href="#inicio" className="rounded-xl px-3 py-2 transition hover:bg-emerald-50 hover:text-emerald-700" onClick={() => setIsQuickMenuOpen(false)}>Inicio</a>
+                    <a href="#nosotros" className="rounded-xl px-3 py-2 transition hover:bg-emerald-50 hover:text-emerald-700" onClick={() => setIsQuickMenuOpen(false)}>Nosotros</a>
+                    <a href="#servicios" className="rounded-xl px-3 py-2 transition hover:bg-emerald-50 hover:text-emerald-700" onClick={() => setIsQuickMenuOpen(false)}>Servicios</a>
+                    <a href="#aliados" className="rounded-xl px-3 py-2 transition hover:bg-emerald-50 hover:text-emerald-700" onClick={() => setIsQuickMenuOpen(false)}>Aliados</a>
+                    <a href="#promociones" className="rounded-xl px-3 py-2 transition hover:bg-emerald-50 hover:text-emerald-700" onClick={() => setIsQuickMenuOpen(false)}>Promociones</a>
+                    <a href="#contacto" className="rounded-xl px-3 py-2 transition hover:bg-emerald-50 hover:text-emerald-700" onClick={() => setIsQuickMenuOpen(false)}>Contacto</a>
+                  </div>
+                </div>
+              ) : null}
+            </div>
             <a href="#contacto" className="hidden rounded-full bg-emerald-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-700 md:inline-flex">Agenda ya</a>
             <button
               type="button"
@@ -157,7 +212,10 @@ function HomePage() {
               aria-label={isMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
               aria-expanded={isMenuOpen}
               aria-controls="mobile-menu"
-              onClick={() => setIsMenuOpen((open) => !open)}
+              onClick={() => {
+                setIsMenuOpen((open) => !open)
+                setIsQuickMenuOpen(false)
+              }}
             >
               {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
